@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: life-organizer
+  datasource:
+    url: jdbc:h2:file:./data/life-organizer
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  h2:
+    console:
+      enabled: true
